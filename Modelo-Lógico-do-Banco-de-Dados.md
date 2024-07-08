@@ -1,1 +1,1 @@
-![Modelo Lógico do Banco de Dados](https://github.com/ticket-go/ticketgo-back-end/assets/105166358/45d1a4f1-77a7-49d1-be12-3fa52d277853)
+![Modelo Lógico do Banco de Dados - TicketGO new](https://github.com/ticket-go/ticketgo-back-end/assets/105166358/e8bc90b5-f204-44da-bf3b-706d95243319)
