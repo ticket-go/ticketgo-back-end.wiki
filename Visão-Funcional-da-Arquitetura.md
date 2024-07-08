@@ -1,1 +1,1 @@
-![Visão Funcional - TicketGo drawio](https://github.com/ticket-go/ticketgo-back-end/assets/105166358/eab0ea0d-2dd2-4800-8c93-c2a297b2a99f)
+![Visão Funcional - TicketGoptbt drawio](https://github.com/ticket-go/ticketgo-back-end/assets/105166358/2cbac4fd-961b-4ce9-907a-b5cd7e560c03)
