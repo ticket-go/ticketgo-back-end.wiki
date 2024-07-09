@@ -1,4 +1,4 @@
-## RF001 - Autenticação do Cliente
+## RNF001 - Autenticação do Cliente
 
 **Como** um usuário,<br>
 **Eu quero** realizar login no sistema,<br>
@@ -8,7 +8,7 @@
 **Quando** inserir minhas credenciais de usuário,<br>
 **Então** o sistema autenticará minhas informações para permitir o acesso.<br>
 
-## RF002 - Disponibilidade Contínua do Marketplace
+## RNF002 - Disponibilidade Contínua do Marketplace
 
 **Como** um usuário do marketplace,<br>
 **Eu quero** acessar o marketplace a qualquer hora do dia ou da noite,<br>
@@ -18,7 +18,7 @@
 **Quando** acessa o site,<br>
 **Então** o marketplace estará disponível 24 horas por dia, todos os dias da semana<br>
 
-## RF003 - Restrição de Acesso ao Histórico de Compras
+## RNF003 - Restrição de Acesso ao Histórico de Compras
 
 **Como** um usuário do sistema,<br>
 **Eu quero** acessar meu próprio histórico de compras,<br>
@@ -28,7 +28,7 @@
 **Quando** acessar meu histórico de compras,<br>
 **Então** apenas as informações das minhas compras serão exibidas, garantindo privacidade e segurança.<br>
 
-## RF004 - Plataforma Web
+## RNF004 - Plataforma Web
 
 **Como** um usuário,<br>
 **Eu quero** acessar o sistema através de um website,<br>
@@ -38,7 +38,7 @@
 **Quando** navegar pelo website do sistema,<br>
 **Então** poderei utilizar todas as funcionalidades disponíveis no sistema.<br>
 
-## RF005 - Logs de Auditoria com Django Simple History
+## RNF005 - Logs de Auditoria com Django Simple History
 
 **Descrição:** Implementar logs de auditoria para operações de banco de dados relevantes utilizando a biblioteca Django Simple History. Esses logs registrarão e armazenarão detalhes das alterações feitas nos modelos de dados do sistema, garantindo rastreabilidade e histórico completo das operações realizadas.
 
