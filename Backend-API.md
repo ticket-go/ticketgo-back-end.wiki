@@ -109,7 +109,7 @@
   </tr>
 </table>
 
-## Events - Tickets
+## Tickets
 
 <table>
   <tr>
