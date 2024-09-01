@@ -1,1 +1,1 @@
-![Usage_Case_Diagram TICKETGO](https://github.com/ticket-go/ticketgo-back-end/assets/105166358/b05037cc-a114-4f07-b640-1e57fd021ed6)
+![Caso de uso Atualizado](https://github.com/user-attachments/assets/f9760e73-f704-4d1f-8aba-8da4a147b046)
