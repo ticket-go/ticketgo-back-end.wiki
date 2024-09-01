@@ -1,10 +1,8 @@
-# Auditoria, Monitoramento e Backup
-
-## Auditoria e monitoramento com Django Simple History
+# Auditoria e monitoramento com Django Simple History
 
 A funcionalidade de auditoria foi implementada no sistema utilizando a biblioteca Django Simple History. Essa implementação visa garantir a rastreabilidade e o histórico completo das operações realizadas nos modelos de dados relevantes. A seguir, estão os detalhes sobre como a auditoria foi configurada e como os usuários podem utilizar essa funcionalidade.
 
-### Implementação
+## Implementação
 
 1. **Biblioteca Django Simple History:**
    Utilizamos a biblioteca [Django Simple History](https://django-simple-history.readthedocs.io/en/latest/) para registrar alterações em nossos modelos de dados. Essa biblioteca fornece um meio simples e eficiente para rastrear mudanças feitas em instâncias de modelos ao longo do tempo.
@@ -21,7 +19,7 @@ A funcionalidade de auditoria foi implementada no sistema utilizando a bibliotec
    Os registros de auditoria serão exibidos para os usuários na aplicação front-end.
 
 
-## Backup
+# Backup
 
 Para realizar backups do banco de dados, implementamos um comando customizado em Django: python manage.py backupdb. Este comando está localizado em apps/core/management/commands/backup.py.
 
