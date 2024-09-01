@@ -18,7 +18,7 @@ A funcionalidade de auditoria foi implementada no sistema utilizando a bibliotec
    Os registros de auditoria são armazenados na mesma base de dados que os dados principais. Cada modelo configurado com Django Simple History terá uma tabela de histórico associada, permitindo a visualização e recuperação de alterações passadas.
 
 4. **Acesso aos Registros:**
-   Os registros de auditoria serão exibidos para o usuário na aplicação front-end.
+   Os registros de auditoria serão exibidos para os usuários na aplicação front-end.
 
 
 ## Backup
