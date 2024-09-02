@@ -51,7 +51,7 @@
   </tr>
   <tr>
     <td>PUT</td>
-    <td>auth/{user_id}change-password/</td>
+    <td>auth/{user_id}/change-password/</td>
     <td>200</td>
     <td>404</td>
   </tr>
