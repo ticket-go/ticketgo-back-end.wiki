@@ -71,7 +71,7 @@
     <td>POST</td>
     <td>auth/logout/</td>
     <td>201</td>
-    <td>400</td>
+    <td>403</td>
   </tr>
   <tr>
     <td>GET</td>
