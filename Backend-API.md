@@ -15,7 +15,7 @@
   </tr>
   <tr>
     <td>GET</td>
-    <td>addresses/{uuid}</td>
+    <td>addresses/{uuid}/</td>
     <td>200</td>
     <td>404</td>
   </tr>
@@ -27,13 +27,13 @@
   </tr>
   <tr>
     <td>PUT</td>
-    <td>addresses/{uuid}</td>
+    <td>addresses/{uuid}/</td>
     <td>200</td>
     <td>400</td>
   </tr>
   <tr>
     <td>DELETE</td>
-    <td>addresses/{uuid}</td>
+    <td>addresses/{uuid}/</td>
     <td>204</td>
     <td>404</td>
   </tr>
@@ -69,7 +69,7 @@
   </tr>
   <tr>
     <td>POST</td>
-    <td>auth/logout</td>
+    <td>auth/logout/</td>
     <td>201</td>
     <td>400</td>
   </tr>
@@ -130,7 +130,7 @@
   </tr>
   <tr>
     <td>GET</td>
-    <td>events/{uuid}</td>
+    <td>events/{uuid}/</td>
     <td>200</td>
     <td>404</td>
   </tr>
@@ -142,13 +142,13 @@
   </tr>
   <tr>
     <td>PUT</td>
-    <td>events/{uuid}</td>
+    <td>events/{uuid}/</td>
     <td>200</td>
     <td>400</td>
   </tr>
   <tr>
     <td>DELETE</td>
-    <td>events/{uuid}</td>
+    <td>events/{uuid}/</td>
     <td>204</td>
     <td>400</td>
   </tr>
@@ -165,31 +165,31 @@
   </tr>
   <tr>
     <td>GET</td>
-    <td>events/{event_uuid}/tickets</td>
+    <td>events/{event_uuid}/tickets/</td>
     <td>200</td>
     <td>404</td>
   </tr>
   <tr>
     <td>GET</td>
-    <td>events/{event_uuid}/tickets/{uuid}</td>
+    <td>events/{event_uuid}/tickets/{uuid}/</td>
     <td>200</td>
     <td>404</td>
   </tr>
   <tr>
     <td>POST</td>
-    <td>events/{event_uuid}/tickets</td>
+    <td>events/{event_uuid}/tickets/</td>
     <td>201</td>
     <td>400</td>
   </tr>
   <tr>
     <td>PUT</td>
-    <td>events/{event_uuid}/tickets/{uuid}</td>
+    <td>events/{event_uuid}/tickets/{uuid}/</td>
     <td>200</td>
     <td>400</td>
   </tr>
   <tr>
     <td>DELETE</td>
-    <td>events/{event_uuid}/tickets/{uuid}</td>
+    <td>events/{event_uuid}/tickets/{uuid}/</td>
     <td>204</td>
     <td>400</td>
   </tr>
@@ -219,7 +219,7 @@
   </tr>
   <tr>
     <td>GET</td>
-    <td>payments/{uuid}</td>
+    <td>payments/{uuid}/</td>
     <td>200</td>
     <td>404</td>
   </tr>
@@ -231,25 +231,25 @@
   </tr>
   <tr>
     <td>PUT</td>
-    <td>payments/{uuid}</td>
+    <td>payments/{uuid}/</td>
     <td>200</td>
     <td>400</td>
   </tr>
   <tr>
     <td>DELETE</td>
-    <td>payments/{uuid}</td>
+    <td>payments/{uuid}/</td>
     <td>204</td>
     <td>400</td>
   </tr>
   <tr>
     <td>GET</td>
-    <td>payments/generate_invoice</td>
+    <td>payments/generate_invoice/</td>
     <td>200</td>
     <td>404</td>
   </tr>
   <tr>
     <td>PUT</td>
-    <td>payments/generate_invoice</td>
+    <td>payments/generate_invoice/</td>
     <td>200</td>
     <td>400</td>
   </tr>
@@ -279,13 +279,13 @@
   </tr>
   <tr>
     <td>GET</td>
-    <td>users/{uuid}</td>
+    <td>users/{uuid}/</td>
     <td>200</td>
     <td>404</td>
   </tr>
   <tr>
     <td>PUT</td>
-    <td>users/{uuid}</td>
+    <td>users/{uuid}/</td>
     <td>200</td>
     <td>400</td>
   </tr>
