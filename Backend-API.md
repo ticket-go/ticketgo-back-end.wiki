@@ -107,7 +107,7 @@
     <td>PUT</td>
     <td>check-ticket/events/{event_uuid}/</td>
     <td>200</td>
-    <td>400</td>
+    <td>409</td>
   </tr>
 </table>
 
@@ -179,12 +179,6 @@
     <td>POST</td>
     <td>events/{event_uuid}/tickets/</td>
     <td>201</td>
-    <td>400</td>
-  </tr>
-  <tr>
-    <td>PUT</td>
-    <td>events/{event_uuid}/tickets/{uuid}/</td>
-    <td>200</td>
     <td>400</td>
   </tr>
   <tr>
