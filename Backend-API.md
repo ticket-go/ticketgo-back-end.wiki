@@ -168,6 +168,12 @@
     <td>events/{event_uuid}/tickets/</td>
     <td>200</td>
     <td>404</td>
+  </tr
+  <tr>
+    <td>GET</td>
+    <td>events/{event_uuid}/tickets/confirmed/</td>
+    <td>200</td>
+    <td>404</td>
   </tr>
   <tr>
     <td>GET</td>
@@ -185,12 +191,6 @@
     <td>DELETE</td>
     <td>events/{event_uuid}/tickets/{uuid}/</td>
     <td>204</td>
-    <td>400</td>
-  </tr>
-  <tr>
-    <td>GET</td>
-    <td>events/{event_uuid}/tickets/{uuid}/send-ticket-email/</td>
-    <td>200</td>
     <td>400</td>
   </tr>
 </table>
