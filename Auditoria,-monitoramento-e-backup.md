@@ -24,8 +24,10 @@ A funcionalidade de auditoria foi implementada no sistema utilizando a bibliotec
 Para realizar backups do banco de dados, implementamos um comando customizado em Django: python manage.py backupdb. Este comando está localizado em apps/core/management/commands/backup.py.
 
 O comando realiza o backup do banco de dados PostgreSQL e salva o arquivo de backup em um diretório específico: apps/core/backups. 
-Ele está sendo executado automaticamente às 19h nas terças-feiras através de agendamento pelo cron do Linux com base no comando adicionado:
-0 19 * * 2 /usr/bin/python3 /home/ubuntu/ticketgo-back-end/manage.py backupdb >> /home/ubuntu/ticketgo-back-end/logs/backup.log 2>&1
 
+Ele está sendo executado automaticamente às 19h nas terças-feiras através de agendamento pelo cron do Linux com base no comando adicionado:
+```
+0 19 * * 2 /usr/bin/python3 /home/ubuntu/ticketgo-back-end/manage.py backupdb >> /home/ubuntu/ticketgo-back-end/logs/backup.log 2>&1
+```
 
 
