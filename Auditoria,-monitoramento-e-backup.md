@@ -19,6 +19,22 @@ A funcionalidade de auditoria foi implementada no sistema utilizando a bibliotec
    Os registros de auditoria serão exibidos para os usuários na aplicação front-end.
 
 
+# Monitoramento com UptimeRobot
+
+Para garantir a disponibilidade contínua da nossa API estamos utilizando os serviços do UptimeRobot. O UptimeRobot é uma ferramenta que verifica a disponibilidade da nossa aplicação e envia alertas caso o serviço esteja fora do ar.
+
+## Configuração do Monitoramento:
+
+- URL de Monitoramento: O monitoramento está configurado para verificar a URL da nossa API em intervalos regulares. A ferramenta utiliza checagens HTTP(s) para assegurar que a aplicação está respondendo conforme o esperado.
+
+- Intervalo de Checagem: A checagem é realizada a cada 5 minutos, garantindo uma resposta rápida em caso de problemas.
+
+- Alertas: O UptimeRobot está configurado para enviar alertas por e-mail sempre que detectar uma indisponibilidade ou erro na API. Estes alertas nos permitem agir rapidamente para resolver quaisquer problemas.
+
+## Link do Monitoramento:
+
+Para visualizar o status e as estatísticas de monitoramento da nossa aplicação, acesse o painel de controle do UptimeRobot através do seguinte link: [Monitoramento UptimeRobot](https://stats.uptimerobot.com/3nDNK4XvbV).
+
 # Backup
 
 Para realizar backups do banco de dados, implementamos um comando customizado em Django: python manage.py backupdb. Este comando está localizado em apps/core/management/commands/backup.py.
