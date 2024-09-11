@@ -41,7 +41,7 @@ Para realizar backups do banco de dados, implementamos um comando customizado em
 
 O comando realiza o backup do banco de dados PostgreSQL e salva o arquivo de backup em um diretório específico: apps/core/backups. 
 
-Ele está sendo executado automaticamente às 19h nas terças-feiras através de agendamento pelo cron do Linux com base no comando adicionado:
+Ele está sendo executado automaticamente às 7h nas quartas-feiras através de agendamento pelo crontab do Linux com base em um script shell:
 ```
 #!/bin/bash
 echo "Cron job started at $(date)" >> /home/ubuntu/ticketgo-back-end/logs/backup.log
@@ -52,4 +52,6 @@ python3 manage.py backupdb >> /home/ubuntu/ticketgo-back-end/logs/backup.log 2>&
 echo "Backup command executed at $(date)" >> /home/ubuntu/ticketgo-back-end/logs/backup.log
 ```
 
-
+```
+0 7 * * 3 /home/ubuntu/ticketgo-back-end/backup.sh
+```
