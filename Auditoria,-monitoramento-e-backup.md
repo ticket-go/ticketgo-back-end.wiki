@@ -43,7 +43,13 @@ O comando realiza o backup do banco de dados PostgreSQL e salva o arquivo de bac
 
 Ele está sendo executado automaticamente às 19h nas terças-feiras através de agendamento pelo cron do Linux com base no comando adicionado:
 ```
-0 19 * * 2 /usr/bin/python3 /home/ubuntu/ticketgo-back-end/manage.py backupdb >> /home/ubuntu/ticketgo-back-end/logs/backup.log 2>&1
+#!/bin/bash
+echo "Cron job started at $(date)" >> /home/ubuntu/ticketgo-back-end/logs/backup.log
+source /home/ubuntu/venv/bin/activate
+cd /home/ubuntu/ticketgo-back-end 
+echo "Virtual environment activated at $(date)" >> /home/ubuntu/ticketgo-back-end/logs/backup.log
+python3 manage.py backupdb >> /home/ubuntu/ticketgo-back-end/logs/backup.log 2>&1
+echo "Backup command executed at $(date)" >> /home/ubuntu/ticketgo-back-end/logs/backup.log
 ```
 
 
