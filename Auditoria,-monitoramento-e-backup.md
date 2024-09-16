@@ -53,5 +53,5 @@ echo "Backup command executed at $(date)" >> /home/ubuntu/ticketgo-back-end/logs
 ```
 
 ```
-0 7 * * 3 /home/ubuntu/ticketgo-back-end/backup.sh
+0 7 * * 4 /home/ubuntu/ticketgo-back-end/backup.sh
 ```
